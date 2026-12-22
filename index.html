@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Tienda de Ropa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Encabezado con el nombre de tu marca y el botón del carrito -->
+  <header class="encabezado">
+    <h1 class="logo">MI ROPITA</h1>
+    <button id="btn-abrir-carrito" class="btn-carrito">
+      Carrito (<span id="contador-carrito">0</span>)
+    </button>
+  </header>
+
+  <!-- Portada principal -->
+  <section class="portada">
+    <h2>LO QUE BUSCAS ESTA ACA</h2>
+    <p>Envíos a todo el país · Retiro en punto de entrega</p>
+  </section>
+
+  <!-- Botones para filtrar por categoría -->
+  <nav class="filtros">
+    <button class="btn-filtro activo" data-categoria="todos">Todo</button>
+    <button class="btn-filtro" data-categoria="remeras">Remeras</button>
+    <button class="btn-filtro" data-categoria="pantalones">Pantalones</button>
+    <button class="btn-filtro" data-categoria="abrigos">Abrigos</button>
+  </nav>
+
+  <!-- Acá van a aparecer tus prendas, fotos, videos y precios -->
+  <main id="catalogo" class="catalogo"></main>
+
+  <!-- Panel lateral del carrito -->
+  <aside id="panel-carrito" class="panel-carrito oculto">
+    <div class="carrito-cabecera">
+      <h3>Tu carrito</h3>
+      <button id="btn-cerrar-carrito" class="btn-cerrar">✕</button>
+    </div>
+
+    <div id="lista-carrito" class="lista-carrito"></div>
+
+    <div class="carrito-pie">
+      <p class="total-texto">Total: $<span id="total-carrito">0</span></p>
+      <button id="btn-whatsapp" class="btn-whatsapp">
+        Finalizar pedido por WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- Conecta con tu archivo de programación -->
+  <script src="script.js"></script>
+</body>
+</html>
