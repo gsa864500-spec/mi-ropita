@@ -6,7 +6,7 @@ const MI_WHATSAPP = "3624864500";
 const productos = [
   {
     id: 1,
-    nombre: "REMERA MARRON",
+    nombre: "img/REMERA MARRON1.jpg.jpeg",
     categoria: "remeras",
     precio: 18500,
     talles: ["1", "2", "3", "4", "5", "6"],
