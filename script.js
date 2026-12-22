@@ -6,7 +6,7 @@ const MI_WHATSAPP = "3624864500";
 const productos = [
   {
     id: 1,
-    nombre: "TOP BEBE",
+    nombre: "REMERA MARRON",
     categoria: "remeras",
     precio: 18500,
     talles: ["1", "2", "3", "4", "5", "6"],
@@ -24,7 +24,7 @@ const productos = [
   },
   {
     id: 3,
-    nombre: "REMERITA ROJA BEBE",
+    nombre: "REMERITA ROJA",
     categoria: "remeras",
     precio: 18500,
     talles: ["1", "2", "3", "4", "5", "6"],
@@ -32,7 +32,7 @@ const productos = [
     video: ""
   },{
     id: 4,
-    nombre: "REMERA RAYADA BEBE",
+    nombre: "remera rayada",
     categoria: "remeras",
     precio: 21000,
     talles: ["1", "2", "3", "4", "5", "6"],
